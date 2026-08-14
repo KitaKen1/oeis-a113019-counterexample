@@ -1,0 +1,11 @@
+name = "oeis_a113019_fc"
+version = "0.1.0"
+defaultTargets = ["OeisA113019FC"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "b33d8678a28118c95d8d4f60b11faaf39ccff1e6"
+
+[[lean_lib]]
+name = "OeisA113019FC"
